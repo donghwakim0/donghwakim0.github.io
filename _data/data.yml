@@ -37,6 +37,8 @@ education:
     time: Feb. 2021 - Feb. 2025
 
 news:
+  - date: "Dec. 2026"
+    content: "Our paper, **Beyond Rate Optimality: How Polyak's Momentum Shapes Non-Convex Optimization**, was accepted to **ICLR 2027**."
   - date: "Sep. 2026"
     content: "Our paper, **Beyond Rate Optimality: How Polyak's Momentum Shapes Non-Convex Optimization**, was accepted to the NeurIPS 2026 OPT Workshop."
   - date: "May 2026"
@@ -55,10 +57,10 @@ publications:
   - title: "Beyond Rate Optimality: How Polyak's Momentum Shapes Non-Convex Optimization"
     authors: "**Donghwa Kim**, [Chulhee Yun](https://chulheeyun.github.io/)"
     venues:
+    - "**ICLR 2027**"
     - "**NeurIPS 2026 Workshop on Optimization for Machine Learning (OPT)**"
     - "**ICML 2026 Workshop on High-dimensional Learning Dynamics (HiLD)**"
-    openreview: "https://openreview.net/forum?id=by4RD1Gkrn"
-    openreview_label: "OpenReview (HiLD)"
+    openreview: "https://openreview.net/forum?id=c2ZDRVXKfy"
   - title: Provable Benefit of Random Permutations over Uniform Sampling in Stochastic Coordinate Descent
     authors: "**Donghwa Kim**, [Jaewook Lee](https://jwlee-primal.com/), [Chulhee Yun](https://chulheeyun.github.io/)"
     conference: "**ICML 2025**"
