@@ -75,10 +75,10 @@ academic-services:
   title: Academic Services
   info:
   - role: Conference Reviewer
-    organization: International Conference on Learning Representations (ICLR)
+    organization: ICLR
     year: "2027"
   - role: Conference Reviewer
-    organization: Neural Information Processing Systems (NeurIPS)
+    organization: NeurIPS
     year: "2026"
     distinction: Top Reviewer
 
